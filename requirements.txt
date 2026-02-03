@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-core
+langchain-chroma
+langchain-ollama
+chromadb
+pypdf
+pandas
+numpy
+scikit-learn
+matplotlib
