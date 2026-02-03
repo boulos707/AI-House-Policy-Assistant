@@ -16,6 +16,7 @@ llm = OllamaLLM(model="llama3.2")
 prompt = ChatPromptTemplate.from_template("""
 You are a tax policy assistant.
 Answer using ONLY the given context.
+Do NOT do extra calculations or reasoning.
 If the answer is not found, say "I don't know".
 
 Context:
